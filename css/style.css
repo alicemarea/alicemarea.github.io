@@ -454,3 +454,21 @@ body::after {
   .tiles, .pair, .places, .set { grid-template-columns: 1fr; }
   .places-main { grid-row: auto; }
 }
+.about .page-head,
+.about .logline {
+  padding-inline: var(--gutter);
+  margin-left: 0;
+}
+
+.about .commission img {
+  width: min(100%, 640px);
+}
+
+.set > * { min-width: 0; }
+
+.set img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
