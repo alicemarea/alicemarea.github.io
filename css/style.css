@@ -336,3 +336,121 @@ body::after {
   margin-right: 0.8rem;
   color: var(--blue);
 }
+
+.about { --gutter: clamp(1rem, 4vw, 2.5rem); }
+
+.about-sec {
+  padding-inline: var(--gutter);
+  margin-top: 5rem;
+}
+
+.about figure { margin: 0; }
+.about figure img { display: block; width: 100%; height: auto; }
+
+.about figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.75rem;
+  color: var(--blue);
+  letter-spacing: 0.1em;
+}
+
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid rgba(0, 255, 136, 0.45);
+  text-decoration: none;
+  color: var(--green);
+  transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+.tile:hover {
+  border-color: var(--green);
+  box-shadow: 0 0 18px rgba(0, 255, 136, 0.25);
+}
+
+.tile img, .tile .ph {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+
+.tile::after {              
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 55%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+}
+
+.tile-label {
+  position: absolute;
+  z-index: 1;
+  left: 1rem; right: 1rem; bottom: 0.9rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+}
+
+.tile-label small { color: var(--blue); font-size: 0.75rem; letter-spacing: 0; }
+
+
+.bleed {
+  margin-inline: calc(-1 * var(--gutter)) !important;
+  margin-bottom: 1.5rem !important;
+}
+.bleed figcaption { padding-inline: var(--gutter); }
+
+.pair {
+  display: grid;
+  grid-template-columns: 16fr 9fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.places {
+  display: grid;
+  grid-template-columns: 7fr 8fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+.places-main { grid-row: span 2; }
+
+.commission {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1.5rem 2rem;
+}
+.commission img { width: min(100%, 640px); }
+.commission figcaption { margin: 0; font-size: 0.8rem; line-height: 1.7; }
+.commission strong { display: block; color: var(--green); font-size: 1rem; letter-spacing: 0.2em; }
+
+.set {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem 2rem;
+  align-items: end;
+}
+.set .ph { aspect-ratio: 16 / 9; }
+.set-text { font-size: 0.8rem; line-height: 1.8; color: var(--blue); }
+.set-text strong { display: block; color: var(--green); font-size: 1rem; letter-spacing: 0.2em; }
+.set-text .button { margin-top: 1rem; }
+
+@media (max-width: 700px) {
+  .tiles, .pair, .places, .set { grid-template-columns: 1fr; }
+  .places-main { grid-row: auto; }
+}
