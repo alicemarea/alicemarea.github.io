@@ -82,7 +82,6 @@ body {
     letter-spacing: 0.12em;
   }
 }
-/* ---------- project pages ---------- */
 
 .lead {
   max-width: 55%;
@@ -176,7 +175,6 @@ body {
 .site-footer a { color: var(--blue); text-decoration: none; }
 .site-footer a:hover { color: var(--green); }
 
-/* ---------- atmosphere ---------- */
 
 
 body {
@@ -243,7 +241,7 @@ body::after {
   flex-wrap: wrap;
   gap: 0.5rem 1.5rem;
 }
-/* ---------- header: project names ---------- */
+
 
 .site-header {
   display: flex;
@@ -260,7 +258,6 @@ body::after {
 }
 
 .site-nav a { margin-left: 0; }
-/* ---------- title row: title left, sun right ---------- */
 
 .page-head {
   display: flex;
