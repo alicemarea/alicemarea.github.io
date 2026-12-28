@@ -121,9 +121,25 @@
 .pj-row figcaption { padding-top: 0.75rem; }
 .pj-hint { margin: 0.5rem 0 0; }
 
+.pj-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+.pj-pair figcaption { padding-top: 0.75rem; }
+
+.pj-note {
+  margin: 1rem 0 0;
+  font-size: 0.85rem;
+  color: #8f9a94;
+}
+
+.pj-about:empty { display: none; }
+
 .site-footer { margin-top: 7rem; }
 
 @media (max-width: 800px) {
   .pj-meta { grid-template-columns: 1fr 1fr; }
   .pj-row figure { flex-basis: 85%; }
+  .pj-pair { grid-template-columns: 1fr; }
 }
