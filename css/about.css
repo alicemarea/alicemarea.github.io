@@ -117,3 +117,28 @@
   .ab-tiles { grid-template-columns: 1fr; }
   .ab-row figure { flex-basis: 88%; }
 }
+.ab.page { padding-top: 1.25rem; }
+
+.ab .page-head { margin-bottom: 0.25rem; }
+
+.ab .page-head h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  letter-spacing: 0.2em;
+  margin: 0;
+}
+
+.ab .logo-sun { width: clamp(52px, 6vw, 72px); }
+
+.ab-intro {
+  max-width: none;
+  margin: 0 0 1.25rem;
+  font-size: clamp(0.9rem, 1.3vw, 1.05rem);
+}
+
+.ab-cover img {
+  width: 100%;
+  height: calc(100svh - 190px);
+  min-height: 320px;
+  object-fit: contain;
+  background: #000;
+}
