@@ -4,97 +4,88 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>distante — alice marandola</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/project.css">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
   <header class="site-header">
-    <nav class="site-nav">
-      <a href="home.html">home</a>
-      <a href="distante.html" aria-current="page">distante</a>
-      <a href="polvere.html">polvere</a>
-      <a href="san.html">san</a>
-    </nav>
+    <div class="wrap">
+      <nav class="site-nav">
+        <a href="home.html">home</a><a href="distante.html" aria-current="page">distante</a><a href="polvere.html">polvere</a><a href="san.html">san</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="page pj">
+  <main class="wrap">
 
-    <div class="page-head pj-pad">
+    <div class="page-head">
       <h1>distante</h1>
       <a class="logo" href="index.html" aria-label="Back to entrance">
         <svg class="logo-sun" viewBox="0 0 400 400" aria-hidden="true">
           <circle cx="200" cy="200" r="38.25" />
-          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" />
+          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(0 200 200)" />
+          <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(0 200 200)" />
           <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(90 200 200)" />
-          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(180 200 200)" />
-          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(270 200 200)" />
-          <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" />
           <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(90 200 200)" />
+          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(180 200 200)" />
           <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(180 200 200)" />
+          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(270 200 200)" />
           <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(270 200 200)" />
         </svg>
       </a>
     </div>
+    <p class="tagline">[tagline]</p>
 
-    <p class="pj-tagline pj-pad">[tagline]</p>
-
-    <figure class="pj-hero">
-      <img src="img/DISTANTE (1).png" alt="A distorted landscape with a small house">
-    </figure>
-
-    <dl class="pj-meta pj-pad">
+    <div class="frame" style="margin-top:2rem"><img src="img/distante-frame.png" alt="A distorted landscape with a small house"></div>
+    <dl class="meta">
       <div><dt>year</dt><dd>2026</dd></div>
       <div><dt>project</dt><dd>interactive installation</dd></div>
       <div><dt>role</dt><dd>[role]</dd></div>
       <div><dt>tools</dt><dd>TouchDesigner, MediaPipe</dd></div>
     </dl>
 
-    <div class="pj-about pj-pad">
-      <p>a photograph, distorted beyond recognition. <br> it is restored only while a finger touches it, and returns to its distorted state as soon as the finger is released.</p>
-      
+    <div class="about">
+      <p>a photograph, distorted beyond recognition. it is restored only while a finger touches it, and returns to its distorted state as soon as the finger is released.</p>
     </div>
 
-    <section class="pj-sec pj-pad">
-      <h2><span class="pj-num">00</span>interaction</h2>
-      <div class="pj-video pj-soon">interaction video — coming soon</div>
+    <section class="section">
+      <h2><span class="num">00</span>interaction</h2>
+      <div class="frame soon">interaction video — coming soon</div>
     </section>
 
-    <section class="pj-sec pj-pad">
-      <h2><span class="pj-num">01</span>before / after</h2>
-      <div class="pj-pair">
+    <section class="section">
+      <h2><span class="num">01</span>before / after</h2>
+      <div class="pair">
         <figure>
-          <img src="img/distante-distorted.jpg" alt="The photograph in its distorted state">
+          <span class="frame"><img src="img/distante-distorted.jpg" alt="The photograph in its distorted state"></span>
           <figcaption>distorted</figcaption>
         </figure>
         <figure>
-          <img src="img/distante-restored.jpg" alt="The photograph restored while a finger touches it">
+          <span class="frame"><img src="img/distante-restored.jpg" alt="The photograph restored while a finger touches it"></span>
           <figcaption>restored while touched</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="pj-sec pj-pad pj-sec-head">
-      <h2><span class="pj-num">02</span>exhibition</h2>
+    <section class="section">
+      <h2><span class="num">02</span>exhibition</h2>
+      <div class="row" tabindex="0" aria-label="Exhibition, scroll sideways">
+        <figure>
+          <span class="frame"><img src="img/distante-exhibition-1.jpg" alt="The installation on display at Il Mostro 23"></span>
+          <figcaption>il mostro 23 · tevere art gallery, rome</figcaption>
+        </figure>
+      </div>
+      <p class="hint">scroll →</p>
     </section>
-
-    <div class="pj-row" tabindex="0" aria-label="Exhibition, scroll sideways">
-      <figure>
-        <img src="img/distante-exhibition-1.jpg" alt="The installation on display at Il Mostro 23">
-        <figcaption>il mostro 23 · tevere art gallery, rome</figcaption>
-      </figure>
-    </div>
-    <p class="pj-hint pj-pad">scroll →</p>
 
   </main>
 
   <footer class="site-footer">
-    <span>alice marandola — 2027</span>
-    <a href="https://instagram.com/alicemarea" target="_blank" rel="noopener">@alicemarea</a>
-    <a href="mailto:alicemarandola.m@gmail.com">alicemarandola.m@gmail.com</a>
+    <div class="wrap">
+      <span>alice marandola — 2027</span>
+      <a href="https://instagram.com/alicemarea" target="_blank" rel="noopener">@alicemarea</a>
+      <a href="mailto:alicemarandola.m@gmail.com">alicemarandola.m@gmail.com</a>
+    </div>
   </footer>
 
 </body>
