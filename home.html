@@ -3,90 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>about — alice marandola</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/about.css">
+  <title>home — alice marandola</title>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
   <header class="site-header">
-    <nav class="site-nav">
-      <a href="home.html" aria-current="page">home</a>
-      <a href="distante.html">distante</a>
-      <a href="polvere.html">polvere</a>
-      <a href="san.html">san</a>
-    </nav>
+    <div class="wrap">
+      <nav class="site-nav">
+        <a href="home.html" aria-current="page">home</a><a href="distante.html">distante</a><a href="polvere.html">polvere</a><a href="san.html">san</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="page ab">
+  <main class="wrap">
 
-    <div class="page-head ab-pad">
+    <div class="page-head">
       <h1>home</h1>
       <a class="logo" href="index.html" aria-label="Back to entrance">
         <svg class="logo-sun" viewBox="0 0 400 400" aria-hidden="true">
           <circle cx="200" cy="200" r="38.25" />
-          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" />
+          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(0 200 200)" />
+          <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(0 200 200)" />
           <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(90 200 200)" />
-          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(180 200 200)" />
-          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(270 200 200)" />
-          <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" />
           <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(90 200 200)" />
+          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(180 200 200)" />
           <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(180 200 200)" />
+          <path class="ray" d="M200 70L204.33 160H195.67L200 70Z" transform="rotate(270 200 200)" />
           <path class="ray" d="M266.569 133.536L229.856 176.372L223.732 170.248L266.569 133.536Z" transform="rotate(270 200 200)" />
         </svg>
       </a>
     </div>
 
-    <p class="ab-intro ab-pad">hi! I'm alicemarea, multimedia artist from italy. <br> this is my portfolio, welcome to my world :)</p>
+    <p class="intro">hi! i'm alicemarea, multimedia artist from italy. this is my portfolio, welcome to my world :)</p>
 
-    <section class="ab-sec ab-pad" id="interactive">
-      <h2><span class="ab-num">00</span>interactive projects</h2>
-      <div class="ab-tiles">
-        <a class="ab-tile" href="san.html">
-          <span class="ab-img"><img src="img/san-frame.png" alt="A girl with pink hair seen from behind, facing a door in a dark room"></span>
-          <span class="ab-label"><span>_01 san</span><small>short film · game</small></span>
+    <section class="section">
+      <h2><span class="num">00</span>interactive</h2>
+      <div class="tiles">
+        <a class="tile" href="san.html">
+          <span class="frame"><img src="img/san-frame.png" alt="A girl with pink hair seen from behind, facing a door in a dark room"></span>
+          <span class="label"><span>_01 san</span><small>short film · game</small></span>
         </a>
-        <a class="ab-tile" href="distante.html">
-          <span class="ab-img"><img src="img/DISTANTE (1).png" alt="A distorted landscape with a small house"></span>
-          <span class="ab-label"><span>_02 distante</span><small>installation</small></span>
+        <a class="tile" href="distante.html">
+          <span class="frame"><img src="img/distante-frame.png" alt="A distorted landscape with a small house"></span>
+          <span class="label"><span>_02 distante</span><small>installation</small></span>
         </a>
-        <a class="ab-tile" href="polvere.html">
-          <span class="ab-img"><img src="img/polvere-frame.jpeg" alt="A girl running happily in a field"></span>
-          <span class="ab-label"><span>_03 polvere</span><small>web artwork</small></span>
+        <a class="tile" href="polvere.html">
+          <span class="frame"><img src="img/polvere-frame.jpeg" alt="A girl running happily in a field"></span>
+          <span class="label"><span>_03 polvere</span><small>web artwork</small></span>
         </a>
       </div>
     </section>
 
-    <section class="ab-sec ab-pad ab-sec-head" id="illustrations">
-      <h2><span class="ab-num">01</span>illustrations</h2>
+    <section class="section">
+      <h2><span class="num">01</span>illustrations</h2>
+      <div class="row" tabindex="0" aria-label="Illustrations, scroll sideways">
+        <figure>
+          <span class="frame"><img src="img/ink-quanta-mediocrita.jpg" alt="Black and white drawing of a girl with wide eyes and a second figure among flowers and wings"></span>
+          <figcaption>quanta mediocrità · 2025</figcaption>
+        </figure>
+        <figure>
+          <span class="frame"><img src="img/ink-untitled.jpg" alt="Black and white ink drawing of a girl with a bob, a large eye and a fish-like creature on a checkered floor"></span>
+          <figcaption>untitled · 2025</figcaption>
+        </figure>
+        <figure>
+          <span class="frame"><img src="img/ink-non-volevo-arrivare-a-tanto.jpg" alt="Black and white sheet of sketched figures and eyes with handwritten Italian notes"></span>
+          <figcaption>non volevo arrivare a tanto · 2023</figcaption>
+        </figure>
+      </div>
+      <p class="hint">scroll →</p>
     </section>
 
-    <div class="ab-row" tabindex="0" aria-label="Illustrations, scroll sideways">
-      <figure>
-        <img src="img/ink-quanta-mediocrita.jpg" alt="Black and white drawing of a girl with wide eyes and a second figure among flowers and wings, with handwritten Italian text">
-        <figcaption>quanta mediocrità stai accettando come straordinaria? · 2025</figcaption>
-      </figure>
-      <figure>
-        <img src="img/ink-untitled.jpg" alt="Black and white ink drawing of a girl with a bob, a large eye and a fish-like creature on a checkered floor">
-        <figcaption>untitled · 2025</figcaption>
-      </figure>
-      <figure>
-        <img src="img/ink-non-volevo-arrivare-a-tanto.jpg" alt="Black and white sheet of sketched figures and eyes with handwritten Italian notes">
-        <figcaption>non volevo arrivare a tanto · 2023</figcaption>
-      </figure>
-    </div>
-    <p class="ab-hint ab-pad">scroll →</p>
-
-    <section class="ab-sec ab-pad" id="commission">
-      <h2><span class="ab-num">02</span>commission</h2>
-      <figure class="ab-commission">
+    <section class="section">
+      <h2><span class="num">02</span>commission</h2>
+      <figure class="commission">
         <img src="img/amuni.png" alt="Cover art for the song Amunì: a figure in a colourful landscape with birds and papers in the air">
         <figcaption>
           <strong>amunì</strong>
-          cover art for the song Amunì by Francesco Anselmo<br>
+          cover art for the song Amuni by Francesco Anselmo<br>
           commissioned work · 2025
         </figcaption>
       </figure>
@@ -95,9 +89,11 @@
   </main>
 
   <footer class="site-footer">
-    <span>alice marandola — 2027</span>
-    <a href="https://instagram.com/alicemarea" target="_blank" rel="noopener">@alicemarea</a>
-    <a href="mailto:alicemarandola.m@gmail.com">alicemarandola.m@gmail.com</a>
+    <div class="wrap">
+      <span>alice marandola — 2027</span>
+      <a href="https://instagram.com/alicemarea" target="_blank" rel="noopener">@alicemarea</a>
+      <a href="mailto:alicemarandola.m@gmail.com">alicemarandola.m@gmail.com</a>
+    </div>
   </footer>
 
 </body>
