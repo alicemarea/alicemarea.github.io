@@ -267,3 +267,9 @@ figcaption { padding-top: 0.6rem; }
   .pair { grid-template-columns: 1fr; }
   .logo-sun { width: 48px; height: 48px; }
 }
+.frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
