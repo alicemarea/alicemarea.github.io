@@ -51,7 +51,7 @@ figure { margin: 0; }
 .site-nav a[aria-current="page"] {
   color: var(--green);
   border-bottom: 1px solid var(--green);
-}
+}ff
 
 .page-head {
   display: flex;
@@ -320,4 +320,10 @@ body.lb-open { overflow: hidden; }
 
 @media (max-width: 760px) {
   .lb-prev, .lb-next { top: auto; bottom: 0.5rem; transform: none; }
+}
+.frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
 }
