@@ -1,5 +1,5 @@
 (function () {
-  var imgs = Array.prototype.slice.call(document.querySelectorAll('.row img, .commission img'));
+ var imgs = Array.prototype.slice.call(document.querySelectorAll('.row img, .commission img, .sheet img'));
   if (!imgs.length) return;
 
   var box = document.createElement('div');
