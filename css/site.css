@@ -327,3 +327,10 @@ body.lb-open { overflow: hidden; }
   object-fit: contain;
   background: #000;
 }
+.page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 3rem;
+}
