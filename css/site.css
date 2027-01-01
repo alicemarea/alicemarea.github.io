@@ -334,3 +334,18 @@ body.lb-open { overflow: hidden; }
   gap: 1.5rem;
   padding-top: 3rem;
 }
+.sheets {
+  display: grid;
+  gap: 2rem;
+}
+
+.sheet .frame {
+  aspect-ratio: auto;
+  background: #fff;
+}
+
+.sheet .frame img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
